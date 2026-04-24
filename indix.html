@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Elbaz Project</title>
+
+<!-- ربط CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage">
+  <h2>Elbaz System</h2>
+  <input type="password" id="password" placeholder="كلمة السر">
+  <button onclick="login()">دخول</button>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard">
+
+  <div class="sidebar">
+    <h3>ELBAZ</h3>
+    <button onclick="logout()">تسجيل خروج</button>
+  </div>
+
+  <div class="content">
+
+    <h2>إضافة عنصر</h2>
+
+    <input type="text" id="name" placeholder="اسم">
+    <input type="text" id="code" placeholder="كود">
+    <input type="file" id="image">
+    <button onclick="addItem()">إضافة</button>
+
+    <div class="cards" id="cards"></div>
+
+  </div>
+</div>
+
+<!-- ربط JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

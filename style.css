@@ -1,0 +1,79 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#0d0d0d;
+  color:white;
+}
+
+/* login */
+#loginPage{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  flex-direction:column;
+}
+
+/* inputs */
+input,button{
+  padding:10px;
+  margin:5px;
+  border-radius:6px;
+  border:none;
+}
+
+button{
+  background:gold;
+  cursor:pointer;
+}
+
+/* dashboard */
+#dashboard{
+  display:none;
+}
+
+/* sidebar */
+.sidebar{
+  position:fixed;
+  width:200px;
+  height:100vh;
+  background:#111;
+  padding:20px;
+}
+
+/* content */
+.content{
+  margin-left:220px;
+  padding:20px;
+}
+
+/* cards */
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.card{
+  background:#1a1a1a;
+  padding:10px;
+  border-radius:10px;
+  width:200px;
+  position:relative;
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  border-radius:10px;
+}
+
+.delete{
+  position:absolute;
+  top:5px;
+  right:5px;
+  background:red;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
